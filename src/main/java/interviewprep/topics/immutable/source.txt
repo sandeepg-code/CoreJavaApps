@@ -1,0 +1,2 @@
+https://stackoverflow.com/questions/5403132/how-to-create-an-immutable-class-in-java-without-using-final-keyword
+https://stackoverflow.com/questions/5403086/implement-a-final-class-without-the-final-keyword
